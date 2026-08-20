@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto Integrador del Área Tecnológica">
+    <title>Capacitor</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0vCYRNVem0En6gOpiCiL7qZY-HDbmF416uepoHSAW750aQgCHxzSXTxZf&s=10">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<header class="header" id="header">
+    <nav class="nav-container nav-center">
+        <a href="pagina principal.html" class="nav-link back-link">&larr; Volver al Inicio</a>
+    </nav>
+</header>
+
+<body>
+    <section id="inicio" class="hero" style="margin-top: 86px;">
+        <div class="hero-content">
+            <h1>Capacitor</h1>
+            <p></p>
+        </div>
+    </section>
+    <section class="featured-section">
+        <div class="container featured-grid">
+            <div class="featured-image-wrapper">
+                <div class="featured-image featured-image-custom" style="background-image: url('imagenes/capacitor.jfif'); aspect-ratio: 3/4; max-width: min(300px, 100%);"></div>
+            </div>
+            <div class="featured-content">
+                <h2>¿Qué es?</h2>
+                <p>Es un componente que almacena energía eléctrica gracias a su campo interno formado por dos placas de metal separadas por un material aislante llamado dieléctrico. Acumula carga y la libera cuando el circuito la necesita.</p>
+                <h2>¿Quién lo inventó?</h2>
+                <p>El concepto de almacenar carga proviene de la jarra de Leyden (Ewald Georg von Kleist y Pieter van Musschenbroek, 1745). Michael Faraday desarrolló la teoría del capacitor, y el modelo electrolítico fue perfeccionado a principios del siglo XX.</p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="esquema-section">
+        <div class="container">
+            <div class="esquema-card">
+                <h3>Símbolo Electrónico</h3>
+                <p class="esquema-sub"></p>
+                <div class="esquema-circuito">
+                    <img src="imagenes/sim-capacitor.png" alt="Símbolo electrónico del capacitor" style="max-width: min(300px, 100%);">
+                </div>
+                <p class="esquema-figura"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="esquema-card faq-card">
+                <div class="faq-header">
+                    <h2>Características</h2>
+                    <p class="faq-subtitle"></p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Capacidad (faradios)</summary>
+                        <div class="faq-answer">
+                            <p>Se mide en faradios (F) e indica la cantidad de carga que puede almacenar.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Tensión máxima</summary>
+                        <div class="faq-answer">
+                            <p>Voltaje máximo que soporta sin dañarse; superarlo puede destruirlo.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Polaridad</summary>
+                        <div class="faq-answer">
+                            <p>Los electrolíticos son polarizados y deben conectarse respetando positivo y negativo.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Carga y descarga</summary>
+                        <div class="faq-answer">
+                            <p>Almacena y libera energía, suavizando las variaciones de tensión del circuito.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="esquema-card menu-card">
+                <h2 class="menu-title">Usos más comunes</h2>
+                <div class="menu-layout">
+                    <div class="menu-wrap">
+
+                        <div class="menu">
+                            <button class="icon-btn active" data-name="Uso 1" data-title="Equipo de sonido" data-desc="Filtra señales y mantiene estable la alimentación en altavoces y amplificadores, mejorando la calidad del audio." data-img="imagenes-usos/capacitor/altavoces.jpg">
+                                <img class="icon-img" src="iconos/capacitor/equipo-sonido.png" alt="Uso 1">
+                                <span class="menu-label">Equipo de sonido</span>
+                            </button>
+
+                            <button class="icon-btn" data-name="Uso 2" data-title="Fuente de alimentación" data-desc="Almacena energía y suaviza las variaciones de tensión para entregar una corriente más estable." data-img="imagenes-usos/capacitor/fuentesalimentación.jpeg">
+                                <img class="icon-img" src="iconos/capacitor/fuente-alimentacion.png" alt="Uso 2">
+                                <span class="menu-label">Fuente de alimentación</span>
+                            </button>
+
+                            <button class="icon-btn" data-name="Uso 3" data-title="Iluminación" data-desc="Corrige el factor de potencia y mejora el arranque de luminarias en balastos y sistemas de iluminación." data-img="imagenes-usos/capacitor/balastosiluminación.jpg">
+                                <img class="icon-img" src="iconos/capacitor/iluminacion.png" alt="Uso 3">
+                                <span class="menu-label">Iluminación</span>
+                            </button>
+
+                            <button class="icon-btn" data-name="Uso 4" data-title="Motores" data-desc="Proporciona el desfase necesario para el arranque y funcionamiento de motores eléctricos." data-img="imagenes-usos/capacitor/arrancadoresmotores.jpg">
+                                <img class="icon-img" src="iconos/capacitor/motor.png" alt="Uso 4">
+                                <span class="menu-label">Motores</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-icon" id="panelIcon">
+                            <img class="icon-img" src="imagenes-usos/capacitor/altavoces.jpg" alt="Uso 1">
+                        </div>
+                        <div class="panel-text">
+                            <h2 id="panelTitle">Equipo de sonido</h2>
+                            <p id="panelDesc">Filtra señales y mantiene estable la alimentación en altavoces y amplificadores, mejorando la calidad del audio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-section featured-reportaje">
+        <div class="container featured-grid">
+            <div class="featured-image-wrapper">
+                <div class="featured-image featured-image-custom" style="background-image: url('imagenes/circ-capacitor.jpeg');"></div>
+            </div>
+            <div class="featured-content">
+                <h2>¿Cómo funciona en el circuito?</h2>
+               <p>El capacitor almacena y libera carga eléctrica: se carga cuando el circuito le entrega corriente y se descarga cuando la tensión baja. En este circuito se conecta para suavizar y estabilizar los pulsos generados por el 555.</p>
+        </div>
+    </section>
+
+    <footer id="contacto" class="footer welcome-footer static-footer">
+        <div class="container">
+            <p>&copy; 2026 Proyecto Grupo 2 · Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        const header = document.getElementById('header');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        const buttons = document.querySelectorAll('.icon-btn');
+        const panelTitle = document.getElementById('panelTitle');
+        const panelDesc = document.getElementById('panelDesc');
+        const panelIcon = document.getElementById('panelIcon');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                panelTitle.textContent = btn.dataset.title;
+                panelDesc.textContent = btn.dataset.desc;
+                panelIcon.innerHTML = '<img class="icon-img" src="' + btn.dataset.img + '" alt="">';
+
+                const panel = document.querySelector('.panel');
+                panel.classList.remove('swap');
+                void panel.offsetWidth;
+                panel.classList.add('swap');
+            });
+        });
+    </script>
+</body>
+</html>

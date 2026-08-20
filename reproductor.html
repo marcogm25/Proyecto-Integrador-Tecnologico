@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0vCYRNVem0En6gOpiCiL7qZY-HDbmF416uepoHSAW750aQgCHxzSXTxZf&s=10">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<header class="header" id="header">
+    <nav class="nav-container nav-center">
+        <a href="linea.html" class="nav-link back-link">&larr;Volver a la Línea</a>
+    </nav>
+</header>
+
+<body class="reproductor-body">
+    <main class="reproductor-main">
+        <h1 class="reproductor-titulo">Presentación del Video</h1>
+        <div class="reproductor-contenedor">
+            <div class="reproductor-pantalla">
+                <video src="video/video.mp4" controls autoplay playsinline></video>
+            </div>
+
+            <div class="reproductor-acciones">
+                <button class="reproductor-recargar" onclick="location.reload()">Recargar Página</button>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contacto" class="footer welcome-footer static-footer">
+        <div class="container">
+            <p>&copy; 2026 Proyecto Grupo 2 · Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

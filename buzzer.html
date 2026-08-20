@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SportNews - Noticias de deportes profesionales en tiempo real">
+    <title>Buzzer</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0vCYRNVem0En6gOpiCiL7qZY-HDbmF416uepoHSAW750aQgCHxzSXTxZf&s=10">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<header class="header" id="header">
+    <nav class="nav-container nav-center">
+        <a href="pagina principal.html" class="nav-link back-link">&larr; Volver al Inicio</a>
+    </nav>
+</header>
+
+<body>
+    <section id="inicio" class="hero" style="margin-top: 86px;">
+        <div class="hero-content">
+            <h1>Buzzer</h1>
+            <p></p>
+        </div>
+    </section>
+    <section class="featured-section">
+        <div class="container featured-grid">
+            <div class="featured-image-wrapper">
+                <div class="featured-image featured-image-custom" style="background-image: url('imagenes/buzzers.jfif');"></div>
+            </div>
+            <div class="featured-content">
+                <h2>¿Qué es?</h2>
+                <p>Es un transductor electroacústico, un componente que convierte una señal eléctrica en una señal sonora (un zumbido o pitido, continuo o intermitente, generalmente de tono agudo) funciona como mecanismo de señalización o aviso y se usa en múltiples sistemas, como automóviles o electrodomésticos, incluidos los despertadores.</p>
+                <h2>¿Quién lo inventó?</h2>
+                <p>No tiene un inventor único; evolucionó a partir de la campana eléctrica y del efecto piezoeléctrico.</p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="esquema-section">
+        <div class="container">
+            <div class="esquema-card">
+                <h3>Símbolo Electrónico</h3>
+                <p class="esquema-sub"></p>
+                <div class="esquema-circuito">
+                    <img src="imagenes/sim-buzzer.jpg" alt="Diagrama del circuito con LED" style="max-width: min(300px, 100%);">
+                </div>
+                <p class="esquema-figura"></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="esquema-card faq-card">
+                <div class="faq-header">
+                    <h2>Características</h2>
+                    <p class="faq-subtitle"></p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Consumo de energía</summary>
+                        <div class="faq-answer">
+                            <p>Bajo consumo de energía.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Costo</summary>
+                        <div class="faq-answer">
+                            <p>Económico.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Sonido generado</summary>
+                        <div class="faq-answer">
+                            <p>Produce pitidos o zumbidos.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Tipos de tecnología</summary>
+                        <div class="faq-answer">
+                            <p>Existen modelos piezoeléctricos y electromagnéticos.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="esquema-card menu-card">
+                <h2 class="menu-title">Usos más comunes</h2>
+                <div class="menu-layout">
+                    <div class="menu-wrap">
+
+                        <div class="menu">
+                            <button class="icon-btn active" data-name="Uso 1" data-title="Arduino" data-desc="En proyectos con Arduino, el buzzer emite pitidos programables para avisos, tonos o melodías de alerta." data-img="imagenes-usos/buzzer/arduino.jpeg">
+                                <img class="icon-img" src="iconos/buzzer/arduino.webp" alt="Uso 1">
+                                <span class="menu-label">Arduino</span>
+                            </button>
+
+                            <button class="icon-btn" data-name="Uso 2" data-title="Teléfonos celulares" data-desc="Genera timbres, notificaciones y tonos de marcado para alertar al usuario de llamadas y mensajes." data-img="imagenes-usos/buzzer/sensorteléfono.avif">
+                                <img class="icon-img" src="iconos/buzzer/celular.png" alt="Uso 2">
+                                <span class="menu-label">Teléfono</span>
+                            </button>
+
+                            <button class="icon-btn" data-name="Uso 3" data-title="Despertador" data-desc="Su zumbido continuo o intermitente se utiliza para despertar a las personas a la hora programada." data-img="imagenes-usos/buzzer/alarma.jpeg">
+                                <img class="icon-img" src="iconos/buzzer/despertador.png" alt="Uso 3">
+                                <span class="menu-label">Despertador</span>
+                            </button>
+
+                            <button class="icon-btn" data-name="Uso 4" data-title="Electrodomésticos" data-desc="Avisa del final de ciclos, errores o advertencias en microondas, lavadoras, hornos y otros aparatos." data-img="imagenes-usos/buzzer/electrodomesticos.webp">
+                                <img class="icon-img" src="iconos/buzzer/electrodomesticos.png" alt="Uso 4">
+                                <span class="menu-label">Electrodomésticos</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-icon" id="panelIcon">
+                            <img class="icon-img" src="imagenes-usos/buzzer/arduino.jpeg" alt="Uso 1">
+                        </div>
+                        <div class="panel-text">
+                            <h2 id="panelTitle">Arduino</h2>
+                            <p id="panelDesc">En proyectos con Arduino, el buzzer emite pitidos programables para avisos, tonos o melodías de alerta.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-section featured-reportaje">
+        <div class="container featured-grid">
+            <div class="featured-image-wrapper">
+                <div class="featured-image featured-image-custom" style="background-image: url('imagenes/circ-buzzer.jpeg');"></div>
+            </div>
+            <div class="featured-content">
+                <h2>¿Cómo funciona en el circuito?</h2>
+               <p>El buzzer tiene un cable en el pin 3 del 555 y a tierra. Como el zumbador intercepta la señal hacer que se enciende y apaga, su disco interno vibra al ritmo de esos pulsos eléctricos. Esa vibración mecánica se transmite al aire y nosotros la escuchamos como un sonido. </p>
+        </div>
+    </section>
+
+    <footer id="contacto" class="footer welcome-footer static-footer">
+        <div class="container">
+            <p>&copy; 2026 Proyecto Grupo 2 · Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        const header = document.getElementById('header');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        const buttons = document.querySelectorAll('.icon-btn');
+        const panelTitle = document.getElementById('panelTitle');
+        const panelDesc = document.getElementById('panelDesc');
+        const panelIcon = document.getElementById('panelIcon');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                panelTitle.textContent = btn.dataset.title;
+                panelDesc.textContent = btn.dataset.desc;
+                panelIcon.innerHTML = '<img class="icon-img" src="' + btn.dataset.img + '" alt="">';
+
+                const panel = document.querySelector('.panel');
+                panel.classList.remove('swap');
+                void panel.offsetWidth;
+                panel.classList.add('swap');
+            });
+        });
+    </script>
+</body>
+</html>
